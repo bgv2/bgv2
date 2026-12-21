@@ -1,7 +1,7 @@
 # Bhargav
 Software developer with an affinity for gradients.
 
-Currently a UVA student (CS major, minor in DS) building websites and projects that save time and connect people.
+UVA alum (CS major, minor in DS) building websites and projects that save time and connect people.
 
 Check out [my website](https://bgv2.github.io) for more info.
 
